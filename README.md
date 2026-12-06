@@ -124,4 +124,16 @@
   <a href="https://github.com/RapuruLokesh">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https
+  <a href="https://www.codechef.com/users/band_tree_66">
+    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
+  </a>
+  <a href="https://hive.smartinterviews.in/profile/lokesh2420030534">
+    <img src="https://img.shields.io/badge/Smart%20Interviews-0F172A?style=for-the-badge&logo=leetcode&logoColor=white" />
+  </a>
+  <a href="mailto:2420030534cse@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<h3 align="center">💫 Let's Build Something Amazing Together!</h3>
+<p align="center">⭐ Thanks for visiting my profile!</p>
